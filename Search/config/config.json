@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "dmcc-search-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/dmccSearch/DmccSearchWebPart.js",
+          "manifest": "./src/webparts/dmccSearch/DmccSearchWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "DmccSearchWebPartStrings": "lib/webparts/dmccSearch/loc/{locale}.js"
+  }
+}

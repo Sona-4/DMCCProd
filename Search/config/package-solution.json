@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "dmcc-search-client-side-solution",
+    "id": "bc404b30-e2f9-479b-a79e-7170ed0a88ab",
+    "version": "1.0.0.1",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "DmccSearch description"
+      },
+      "longDescription": {
+        "default": "DmccSearch description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "dmcc-search Feature",
+        "description": "The feature that activates elements of the dmcc-search solution.",
+        "id": "fff4f4a5-8770-4676-88e1-690a6ddb3c45",
+        "version": "1.0.0.1"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/dmcc-search.sppkg"
+  }
+}
